@@ -1,0 +1,13 @@
+# Compiled binary
+playlist
+
+# Object files
+*.o
+
+# Temporary files
+*.out
+*.exe
+
+# OS junk
+.DS_Store
+Thumbs.db
